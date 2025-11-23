@@ -27,7 +27,6 @@ body{
     flex-direction: column;
     gap: 40px;
 }
-
 .navigation{
     color: white;
     font-weight: 200;
@@ -110,6 +109,7 @@ flex-direction: row;
     color: white;
     width: 150px;
     text-align: center;
+    align-items: center;
 }
 
 .box:hover{
@@ -131,30 +131,102 @@ flex-direction: row;
     background-color:#202023;
 }
 
+.second-section-title{
+    margin: 0;
+    padding: 10px 0;
+    color: white; 
+    font-family: 'Inter';
+font-weight: 100;
+font-style: Thin;
+font-size: 64px;
+line-height: 100%;
+letter-spacing: 0%;
+text-align: center;
+}
+
+.third-section-title{
+    margin: 0;
+  padding: 10px 0;  
+    color: white; 
+    font-family: 'Inter';
+font-weight: 100;
+font-style: Thin;
+font-size: 64px;
+line-height: 100%;
+letter-spacing: 0%;
+text-align: center;
+}
+
 .choice-box{
     border: 1px solid white;
-    width: 300px;
-    height:230px ;
     display: flex;
     align-items: center;
     flex-direction: column;
     
+}
+
+.choice-button{
+    background-color:#B47B48 ;
+     color: white;
+      border-radius: 17px;
+       padding: 15px;
+        width: 100px;
+}
+
+.choice-title{
+    color: white; 
+    font-size: 24px;
+}
+
+.choice-box > h3{
+    margin: 10px 0 ;
 }
 
 .choice-container{
     display: flex;
     flex-direction: column;
     align-items: center;
+    flex-basis: calc((100% - 200px) / 2);
 }
 
 .types-container{
     display: flex;
     flex-wrap: wrap;
-    justify-content: center;
-    
+    justify-content: space-between;
+    row-gap: 20px;
     
 }
 
 .third-section{
     background-color:#202023 ;
+}
+
+.recipea-box{
+    background-color:#F2F2F24D ;
+    width: 290px;
+    height: 150px;
+}
+
+.r-text{
+    color: white;
+    font-weight: 500;
+    font-size: 24px;
+}
+
+.recipea-container{
+    display: flex;
+    flex-direction: column;
+}
+
+.two{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+
+.three{
+    display: flex;
+    justify-content: center;
+    align-items:flex-end;
 }
